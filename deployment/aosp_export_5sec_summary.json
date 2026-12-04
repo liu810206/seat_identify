@@ -1,0 +1,142 @@
+[
+  {
+    "directory": "aosp_export_5sec_cnn",
+    "file": "cnn_model.keras",
+    "size_kb": 84.8
+  },
+  {
+    "directory": "aosp_export_5sec_cnn",
+    "file": "cnn_model.tflite",
+    "size_kb": 22.5
+  },
+  {
+    "directory": "aosp_export_5sec_cnn",
+    "file": "cnn_params.h",
+    "size_kb": 0.7
+  },
+  {
+    "directory": "aosp_export_5sec_cnn",
+    "file": "scaler_params.json",
+    "size_kb": 0.7
+  },
+  {
+    "directory": "aosp_export_5sec_mlp",
+    "file": "mlp_params.h",
+    "size_kb": 0.3
+  },
+  {
+    "directory": "aosp_export_5sec_mlp",
+    "file": "model.onnx",
+    "size_kb": 1.7
+  },
+  {
+    "directory": "aosp_export_5sec_mlp",
+    "file": "model.pkl",
+    "size_kb": 14.8
+  },
+  {
+    "directory": "aosp_export_5sec_mlp",
+    "file": "scaler.pkl",
+    "size_kb": 0.6
+  },
+  {
+    "directory": "aosp_export_5sec_mlp",
+    "file": "scaler_params.json",
+    "size_kb": 0.1
+  },
+  {
+    "directory": "aosp_export_5sec_randomforest",
+    "file": "model.onnx",
+    "size_kb": 243.5
+  },
+  {
+    "directory": "aosp_export_5sec_randomforest",
+    "file": "model.pkl",
+    "size_kb": 572.1
+  },
+  {
+    "directory": "aosp_export_5sec_randomforest",
+    "file": "randomforest_params.h",
+    "size_kb": 1.0
+  },
+  {
+    "directory": "aosp_export_5sec_randomforest",
+    "file": "scaler.pkl",
+    "size_kb": 0.9
+  },
+  {
+    "directory": "aosp_export_5sec_randomforest",
+    "file": "scaler_params.json",
+    "size_kb": 1.0
+  },
+  {
+    "directory": "aosp_export_5sec_svm_rbf",
+    "file": "model.onnx",
+    "size_kb": 212.1
+  },
+  {
+    "directory": "aosp_export_5sec_svm_rbf",
+    "file": "model.pkl",
+    "size_kb": 371.6
+  },
+  {
+    "directory": "aosp_export_5sec_svm_rbf",
+    "file": "scaler.pkl",
+    "size_kb": 0.9
+  },
+  {
+    "directory": "aosp_export_5sec_svm_rbf",
+    "file": "scaler_params.json",
+    "size_kb": 1.0
+  },
+  {
+    "directory": "aosp_export_5sec_svm_rbf",
+    "file": "svm_rbf_params.h",
+    "size_kb": 0.9
+  },
+  {
+    "directory": "aosp_export_5sec_transformer",
+    "file": "scaler_params.json",
+    "size_kb": 0.7
+  },
+  {
+    "directory": "aosp_export_5sec_transformer",
+    "file": "transformer_model.keras",
+    "size_kb": 57.9
+  },
+  {
+    "directory": "aosp_export_5sec_transformer",
+    "file": "transformer_model.tflite",
+    "size_kb": 8.5
+  },
+  {
+    "directory": "aosp_export_5sec_transformer",
+    "file": "transformer_params.h",
+    "size_kb": 0.8
+  },
+  {
+    "directory": "aosp_export_5sec_xgboost",
+    "file": "model.onnx",
+    "size_kb": 37.3
+  },
+  {
+    "directory": "aosp_export_5sec_xgboost",
+    "file": "model.pkl",
+    "size_kb": 108.2
+  },
+  {
+    "directory": "aosp_export_5sec_xgboost",
+    "file": "scaler.pkl",
+    "size_kb": 0.9
+  },
+  {
+    "directory": "aosp_export_5sec_xgboost",
+    "file": "scaler_params.json",
+    "size_kb": 1.0
+  },
+  {
+    "directory": "aosp_export_5sec_xgboost",
+    "file": "xgboost_params.h",
+    "size_kb": 0.9
+  }
+]

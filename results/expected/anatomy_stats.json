@@ -1,0 +1,19 @@
+{
+ "delta": 0.52,
+ "n_windows_test": 1766,
+ "midpoint_win_acc_test": 0.5413,
+ "passenger_test_windows": 883,
+ "passenger_windows_left_of_delta_pct": 66.25,
+ "passenger_missed_pct": 66.25,
+ "driver_test_windows": 883,
+ "driver_windows_right_of_delta_pct": 25.48,
+ "driver_false_alarm_pct": 25.48,
+ "missed_counts_by_format": {
+  "new_elecrow": 213,
+  "old_hmtech": 372
+ },
+ "false_counts_by_format": {
+  "new_elecrow": 72,
+  "old_hmtech": 153
+ }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "model": "CNN",
+    "window_size": 16.0,
+    "k": 21,
+    "best_params": "fixed_architecture",
+    "selected_features": "tap_regularity, duty_cycle, latency_volatility, mean_x_mm, click_latency_s, burstiness_score, max_deviation_mm, max_accel_mm_s2, start_x_mm, max_vel_mm_s, end_x_mm, std_vel_mm_s, efficiency, curvature, click_duration_s, end_y_mm, avg_vel_mm_s, mean_y_mm, start_y_mm, x_displacement_mm, e2e_intercept_mm",
+    "subject_f1": 0.9090909090909092,
+    "window_f1": 0.9094489304434056,
+    "subject_accuracy": 0.9090909090909092,
+    "window_accuracy": 0.9095744680851064
+  },
+  {
+    "model": "MLP",
+    "window_size": 14.0,
+    "k": 17,
+    "best_params": "{'activation': 'relu', 'alpha': 0.0001, 'hidden_layer_sizes': (64,), 'learning_rate_init': 0.001}",
+    "selected_features": "tap_regularity, duty_cycle, latency_volatility, mean_x_mm, click_latency_s, burstiness_score, efficiency, max_accel_mm_s2, end_x_mm, curvature, start_x_mm, std_vel_mm_s, click_duration_s, avg_vel_mm_s, max_deviation_mm, end_y_mm, start_y_mm",
+    "subject_f1": 0.9548325358851674,
+    "window_f1": 0.8709461983479126,
+    "subject_accuracy": 0.9545454545454546,
+    "window_accuracy": 0.8714285714285714
+  },
+  {
+    "model": "RandomForest",
+    "window_size": 14.0,
+    "k": 17,
+    "best_params": "{'max_depth': 6, 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 100}",
+    "selected_features": "tap_regularity, duty_cycle, latency_volatility, mean_x_mm, click_latency_s, burstiness_score, efficiency, max_accel_mm_s2, end_x_mm, curvature, start_x_mm, std_vel_mm_s, click_duration_s, avg_vel_mm_s, max_deviation_mm, end_y_mm, start_y_mm",
+    "subject_f1": 1.0,
+    "window_f1": 0.9809523809523808,
+    "subject_accuracy": 1.0,
+    "window_accuracy": 0.9809523809523808
+  },
+  {
+    "model": "SVM-RBF",
+    "window_size": 16.0,
+    "k": 21,
+    "best_params": "{'C': 1.0, 'gamma': 'scale'}",
+    "selected_features": "tap_regularity, duty_cycle, latency_volatility, mean_x_mm, click_latency_s, burstiness_score, max_deviation_mm, max_accel_mm_s2, start_x_mm, max_vel_mm_s, end_x_mm, std_vel_mm_s, efficiency, curvature, click_duration_s, end_y_mm, avg_vel_mm_s, mean_y_mm, start_y_mm, x_displacement_mm, e2e_intercept_mm",
+    "subject_f1": 0.9548325358851674,
+    "window_f1": 0.9306922269801208,
+    "subject_accuracy": 0.9545454545454546,
+    "window_accuracy": 0.9308510638297872
+  },
+  {
+    "model": "Transformer",
+    "window_size": 1.0,
+    "k": 20,
+    "best_params": "fixed_architecture",
+    "selected_features": "tap_regularity, duty_cycle, latency_volatility, start_x_mm, burstiness_score, mean_x_mm, click_duration_s, start_y_mm, click_latency_s, end_x_mm, end_y_mm, mean_y_mm, e2e_intercept_mm, avg_vel_mm_s, max_vel_mm_s, max_deviation_mm, angle_deg, x_displacement_mm, max_accel_mm_s2, y_displacement_mm",
+    "subject_f1": 0.438961038961039,
+    "window_f1": 0.4665605431238555,
+    "subject_accuracy": 0.5909090909090909,
+    "window_accuracy": 0.6135155656795748
+  },
+  {
+    "model": "XGBoost",
+    "window_size": 15.0,
+    "k": 5,
+    "best_params": "{'colsample_bytree': 0.8, 'learning_rate': 0.05, 'max_depth': 5, 'n_estimators': 100, 'subsample': 1.0}",
+    "selected_features": "tap_regularity, duty_cycle, latency_volatility, mean_x_mm, click_latency_s",
+    "subject_f1": 0.9548325358851674,
+    "window_f1": 0.9184122465602734,
+    "subject_accuracy": 0.9545454545454546,
+    "window_accuracy": 0.9187817258883249
+  }
+]
